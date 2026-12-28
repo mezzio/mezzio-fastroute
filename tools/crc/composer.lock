@@ -154,16 +154,16 @@
         },
         {
             "name": "php-standard-library/php-standard-library",
-            "version": "6.4.2",
+            "version": "6.4.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-standard-library/php-standard-library.git",
-                "reference": "f537759b58ba36c8093505004e1bff7578238736"
+                "reference": "4db9868970620c76e890ddfab7988a7a3efa28b4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-standard-library/php-standard-library/zipball/f537759b58ba36c8093505004e1bff7578238736",
-                "reference": "f537759b58ba36c8093505004e1bff7578238736",
+                "url": "https://api.github.com/repos/php-standard-library/php-standard-library/zipball/4db9868970620c76e890ddfab7988a7a3efa28b4",
+                "reference": "4db9868970620c76e890ddfab7988a7a3efa28b4",
                 "shasum": ""
             },
             "require": {
@@ -255,7 +255,7 @@
                 "php-standard-library/vec": "self.version"
             },
             "require-dev": {
-                "carthage-software/mago": "^1.50.0",
+                "carthage-software/mago": "^1.66.3",
                 "ext-brotli": "*",
                 "infection/infection": "^0.32.7",
                 "php-coveralls/php-coveralls": "^2.9.1",
@@ -429,7 +429,7 @@
             "description": "PHP Standard Library",
             "support": {
                 "issues": "https://github.com/php-standard-library/php-standard-library/issues",
-                "source": "https://github.com/php-standard-library/php-standard-library/tree/6.4.2"
+                "source": "https://github.com/php-standard-library/php-standard-library/tree/6.4.4"
             },
             "funding": [
                 {
@@ -441,8 +441,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-10-28T08:36:50+00:00",
-            "published-time": "2026-10-28T15:53:46+00:00"
+            "time": "2026-12-26T12:18:38+00:00",
+            "published-time": "2026-12-26T12:49:46+00:00"
         },
         {
             "name": "psr/container",
